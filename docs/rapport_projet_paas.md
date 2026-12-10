@@ -2,9 +2,11 @@
 
 **Rapport de projet académique**
 
-**Étudiant :** Yassine El-Ayadi
+**Étudiant :** Ayadi Yassine — GLSI3, C1
 
-**Encadrant :** à compléter
+**Matière :** Virtualisation et Cloud
+
+**Dépôt GitHub du projet :** [proxmox-flask-paas](https://github.com/yasiine-ayaady/proxmox-flask-paas)
 
 **Date :** 10 décembre 2026
 
@@ -73,6 +75,20 @@ Le déploiement final, nommé flask-demo-project dans le tableau de bord, utilis
 - État affiché : En ligne
 
 La page de l’application a été ouverte avec succès et affichait « Hello, World! ». Ce résultat confirme le fonctionnement du parcours complet entre l’interface, Terraform, Proxmox, le script de provisionnement et le service Flask.
+
+## Captures du déploiement
+
+![Tableau de bord PaaS affichant l’application flask-demo-project en ligne, la VM 107 et les journaux Terraform.](captures/01-tableau-de-bord-deploiement.png)
+
+*Figure 1 — Tableau de bord de la plateforme après le déploiement réussi.*
+
+![Application Flask déployée sur la VM, affichant le message Hello, World! dans le navigateur.](captures/02-application-flask-hello-world.png)
+
+*Figure 2 — Page d’accueil de l’application Flask déployée.*
+
+![Interface Proxmox VE montrant la VM 107 en fonctionnement sur le nœud pve.](captures/03-vm-107-proxmox.png)
+
+*Figure 3 — Vue Proxmox VE de la machine virtuelle créée pour l’application.*
 
 ## Difficultés rencontrées et solutions
 
